@@ -1,0 +1,236 @@
+{
+  "products": [
+    {
+      "id": "prod_1",
+      "name": "Organic Honeycrisp Apples",
+      "category": "Fruits",
+      "price": 4.99,
+      "unit": "1 lb",
+      "image": "🍎",
+      "description": "Sweet, crisp, and fresh organic Honeycrisp apples sourced directly from local orchards.",
+      "stock": 44,
+      "rating": 4.8,
+      "featured": true
+    },
+    {
+      "id": "prod_2",
+      "name": "Organic Haas Avocados",
+      "category": "Fruits",
+      "price": 5.99,
+      "unit": "pack of 4",
+      "image": "🥑",
+      "description": "Creamy, nutrient-rich organic avocados, perfect for fresh guacamole or spreading on sourdough toast.",
+      "stock": 28,
+      "rating": 4.9,
+      "featured": true
+    },
+    {
+      "id": "prod_3",
+      "name": "Organic Baby Spinach",
+      "category": "Vegetables",
+      "price": 3.49,
+      "unit": "5 oz tub",
+      "image": "🥬",
+      "description": "Pre-washed and ready to eat organic baby spinach. Perfect for salads, smoothies, or sautéing.",
+      "stock": 25,
+      "rating": 4.6,
+      "featured": false
+    },
+    {
+      "id": "prod_4",
+      "name": "Heirloom Cherry Tomatoes",
+      "category": "Vegetables",
+      "price": 4.29,
+      "unit": "1 pint",
+      "image": "🍅",
+      "description": "A colorful mix of sweet, juicy heirloom cherry tomatoes grown using sustainable organic farming methods.",
+      "stock": 20,
+      "rating": 4.7,
+      "featured": true
+    },
+    {
+      "id": "prod_5",
+      "name": "Artisanal Sourdough Bread",
+      "category": "Bakery",
+      "price": 6.49,
+      "unit": "1 loaf",
+      "image": "🍞",
+      "description": "Naturally leavened sourdough bread baked daily. Features a crispy crust and a soft, tangy interior.",
+      "stock": 15,
+      "rating": 4.9,
+      "featured": true
+    },
+    {
+      "id": "prod_6",
+      "name": "Organic Whole Milk",
+      "category": "Dairy",
+      "price": 4.89,
+      "unit": "0.5 gal",
+      "image": "🥛",
+      "description": "High-quality, pasteurized organic whole milk from grass-fed cows. Rich in calcium and vitamin D.",
+      "stock": 28,
+      "rating": 4.7,
+      "featured": false
+    },
+    {
+      "id": "prod_7",
+      "name": "Grass-Fed Salted Butter",
+      "category": "Dairy",
+      "price": 5.29,
+      "unit": "8 oz pack",
+      "image": "🧈",
+      "description": "Rich and creamy butter churned from the cream of grass-fed cows. Lightly salted for cooking and baking.",
+      "stock": 35,
+      "rating": 4.8,
+      "featured": false
+    },
+    {
+      "id": "prod_8",
+      "name": "Organic Blueberries",
+      "category": "Fruits",
+      "price": 3.99,
+      "unit": "6 oz pack",
+      "image": "🫐",
+      "description": "Sweet, antioxidant-rich fresh organic blueberries. Great for breakfast bowls or snacking.",
+      "stock": 40,
+      "rating": 4.5,
+      "featured": false
+    },
+    {
+      "id": "prod_9",
+      "name": "Roasted Salted Almonds",
+      "category": "Snacks",
+      "price": 6.99,
+      "unit": "10 oz bag",
+      "image": "🥜",
+      "description": "Premium whole almonds roasted to perfection and lightly salted. A high-protein, delicious snack.",
+      "stock": 50,
+      "rating": 4.6,
+      "featured": false
+    },
+    {
+      "id": "prod_10",
+      "name": "Organic Maple Granola",
+      "category": "Snacks",
+      "price": 5.49,
+      "unit": "12 oz bag",
+      "image": "🥣",
+      "description": "Crunchy clusters of rolled oats, almonds, and pumpkin seeds sweetened with pure Canadian maple syrup.",
+      "stock": 22,
+      "rating": 4.8,
+      "featured": true
+    },
+    {
+      "id": "prod_11",
+      "name": "Cold Brew Coffee Conc.",
+      "category": "Beverages",
+      "price": 8.99,
+      "unit": "32 oz bottle",
+      "image": "☕",
+      "description": "Smooth, bold cold brew concentrate made from medium-roasted organic arabica coffee beans.",
+      "stock": 18,
+      "rating": 4.9,
+      "featured": true
+    },
+    {
+      "id": "prod_12",
+      "name": "Organic Green Tea",
+      "category": "Beverages",
+      "price": 3.99,
+      "unit": "20 bags",
+      "image": "🍵",
+      "description": "Delicate, refreshing organic green tea leaves packed in eco-friendly, plastic-free tea bags.",
+      "stock": 30,
+      "rating": 4.7,
+      "featured": false
+    }
+  ],
+  "orders": [
+    {
+      "id": "ord_101",
+      "customerName": "Alice Johnson",
+      "customerEmail": "alice@example.com",
+      "address": "789 Pine Rd, Seattle, WA 98101",
+      "items": [
+        {
+          "productId": "prod_1",
+          "name": "Organic Honeycrisp Apples",
+          "quantity": 2,
+          "price": 4.99
+        },
+        {
+          "productId": "prod_5",
+          "name": "Artisanal Sourdough Bread",
+          "quantity": 1,
+          "price": 6.49
+        }
+      ],
+      "total": 16.47,
+      "status": "Delivered",
+      "date": "2026-06-10T14:32:00.000Z"
+    },
+    {
+      "id": "ord_102",
+      "customerName": "Bob Smith",
+      "customerEmail": "bob@example.com",
+      "address": "456 Oak Ave, Boston, MA 02110",
+      "items": [
+        {
+          "productId": "prod_2",
+          "name": "Organic Haas Avocados",
+          "quantity": 1,
+          "price": 5.99
+        },
+        {
+          "productId": "prod_11",
+          "name": "Cold Brew Coffee Conc.",
+          "quantity": 2,
+          "price": 8.99
+        }
+      ],
+      "total": 23.97,
+      "status": "Shipped",
+      "date": "2026-06-11T09:15:00.000Z"
+    },
+    {
+      "id": "ord_48099",
+      "customerName": "qwerty",
+      "customerEmail": "abd@gmail.com",
+      "address": "12345678, india, 827001",
+      "items": [
+        {
+          "productId": "prod_1",
+          "name": "Organic Honeycrisp Apples",
+          "quantity": 1,
+          "price": 4.99
+        },
+        {
+          "productId": "prod_2",
+          "name": "Organic Haas Avocados",
+          "quantity": 1,
+          "price": 5.99
+        }
+      ],
+      "total": 15.97,
+      "status": "Pending",
+      "date": "2026-06-11T07:53:38.614Z"
+    },
+    {
+      "id": "ord_65785",
+      "customerName": "Alice Green",
+      "customerEmail": "alice@greensprout.com",
+      "address": "789 Garden Road, Seattle, 98105",
+      "items": [
+        {
+          "productId": "prod_2",
+          "name": "Organic Haas Avocados",
+          "quantity": 1,
+          "price": 5.99
+        }
+      ],
+      "total": 10.98,
+      "status": "Pending",
+      "date": "2026-06-11T08:00:24.427Z"
+    }
+  ]
+}
